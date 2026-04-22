@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.5.11709.299 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhiteDay.Api", "WhiteDay.Api.csproj", "{97021507-C5B4-72A2-1E8F-83292FEF07FC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97021507-C5B4-72A2-1E8F-83292FEF07FC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97021507-C5B4-72A2-1E8F-83292FEF07FC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97021507-C5B4-72A2-1E8F-83292FEF07FC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97021507-C5B4-72A2-1E8F-83292FEF07FC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DA32E2D4-50BD-443C-B2EE-F82371BC5B3D}
+	EndGlobalSection
+EndGlobal

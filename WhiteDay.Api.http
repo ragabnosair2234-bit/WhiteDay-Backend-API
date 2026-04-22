@@ -1,0 +1,52 @@
+@WhiteDay.Api_HostAddress = http://localhost:5296
+
+### 1. Get Your Custom Booking Summary
+GET {{WhiteDay.Api_HostAddress}}/api/bookings/summary
+Accept: application/json
+
+### --------------------------------------------------------
+### NEW GENERATED ENDPOINTS TO TEST
+### --------------------------------------------------------
+
+### 2. Get All Users
+GET {{WhiteDay.Api_HostAddress}}/api/users
+Accept: application/json
+
+### 3. Get All Services (Wedding Halls, Suits, etc.)
+GET {{WhiteDay.Api_HostAddress}}/api/services
+Accept: application/json
+
+### 4. Get All Service Types
+GET {{WhiteDay.Api_HostAddress}}/api/serviceTypes
+Accept: application/json
+
+### 5. Get All Wallet Payments
+GET {{WhiteDay.Api_HostAddress}}/api/walletPayments
+Accept: application/json
+
+### 6. Get All Reviews
+GET {{WhiteDay.Api_HostAddress}}/api/reviews
+Accept: application/json
+
+### 7. Get All Platform Contacts
+GET {{WhiteDay.Api_HostAddress}}/api/platformContacts
+Accept: application/json
+
+### --------------------------------------------------------
+### EXAMPLE: HOW TO INSERT DATA (POST REQUEST)
+### --------------------------------------------------------
+
+### 8. Add a New User to the Database
+POST {{WhiteDay.Api_HostAddress}}/api/users
+Content-Type: application/json
+
+{
+  "user_id": 999,
+  "first_name": "Test",
+  "last_name": "User",
+  "phone": "01012345678",
+  "email": "test@whiteday.com",
+  "password": "hashedpassword123",
+  "role": "customer",
+  "created_at": "2026-04-23T00:00:00"
+}
